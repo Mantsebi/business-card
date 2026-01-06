@@ -1,0 +1,27 @@
+body {
+    margin: 20px;
+    font-family: ar;
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    color: #252422;
+    background-color: #fffcf2;
+    border-bottom: 10px solid #eb5e28;
+    border-radius: 15px;
+    box-shadow: 4px 4px 3px #aaaaaa;
+}
+
+.card-details {
+    margin-left: 20px;
+}
